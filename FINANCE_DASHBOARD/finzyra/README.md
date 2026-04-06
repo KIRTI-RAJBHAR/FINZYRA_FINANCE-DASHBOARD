@@ -161,14 +161,7 @@ Visual savings goal tracker.
 
 ---
 
-## 🌐 Deploy to GitHub Pages
 
-1. Push the `finzyra` folder to GitHub
-2. Go to repo → **Settings** → **Pages**
-3. Source: `main` branch → `/ (root)` → **Save**
-4. Live at: `https://YOUR-USERNAME.github.io/finzyra`
-
----
 
 ## 🛠️ Tech Stack
 
